@@ -1,12 +1,11 @@
 # CPA Bear narration
 
-The voice recordings for the CPA Bear video series, kept so that no session has to pay for them again. The scripts, and the code that makes the videos, are in [cpabear/cpabear](https://github.com/cpabear/cpabear), under `videos/`.
+The voice recordings for the CPA Bear video series, kept so that no session has to pay for them again. The voices are generated. The scripts, and the code that makes the videos, are in [cpabear/cpabear](https://github.com/cpabear/cpabear), under `videos/`.
 
 ## What is here
 
 - **A folder for each section and video,** with the names they have in `videos/`: `far/10-1-five-steps-of-revenue`.
 - **Two files for each passage.** The `.ogg` is the sound (Opus, 48 kHz, one channel). The `.json` beside it has the words the voice was given and the time of each character. ISC has two voices: the recordings with a `rate` of 24000 are Rob's, from Mistral, and the rest are Lauren's, from ElevenLabs, from before the section changed voice.
-- **`earlier/`** holds takes that no script uses now, because the words changed or were read again. They have times but no words.
 
 A file's name is a fingerprint of its words, the voice, and the voice's settings. The code looks a passage up by that name, so do not rename anything.
 
