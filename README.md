@@ -17,7 +17,7 @@ Unpacked, a recording is about 30 times larger, and a section can take over 10 G
 ```bash
 git clone --depth 1 --filter=blob:none --sparse https://github.com/cpabear/narration ../narration
 git -C ../narration sparse-checkout set isc
-python3 videos/tools/voices.py restore ../narration isc
+.venv/bin/python videos/tools/voices.py restore ../narration isc
 ```
 
 Run it from the root of the book's repository, after the setup in `videos/README.md`.
@@ -27,12 +27,12 @@ Run it from the root of the book's repository, after the setup in `videos/README
 After voicing, and before the session ends:
 
 ```bash
-python3 videos/tools/voices.py save ../narration isc
+.venv/bin/python videos/tools/voices.py save ../narration isc
 git -C ../narration add --all
 git -C ../narration commit -m "ISC 1.1 to 1.5"
 git -C ../narration push
 ```
 
-`save` adds only what is missing, and it never removes anything. If the push is refused because another session pushed first, run `git -C ../narration pull --rebase`, then push again: two sessions never write the same file with different contents.
+`save` adds only what is missing, and it never removes anything. If the push is refused because another session pushed first, run `git -C ../narration pull --rebase`, then push again. Two sessions touch the same file only if both voiced the same passage, and then either one will do.
 
 Keep each push under about 500 MB. GitHub refuses a push over 2 GB.
