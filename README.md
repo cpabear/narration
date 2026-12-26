@@ -5,7 +5,7 @@ The voice recordings for the CPA Bear video series, kept so that no session has 
 ## What is here
 
 - **A folder for each section and video,** with the names they have in `videos/`: `far/10-1-five-steps-of-revenue`.
-- **Two files for each passage.** The `.ogg` is the sound (Opus, 48 kHz, one channel). The `.json` beside it has the words the voice was given and the time of each character. ISC has two voices: the recordings with a `rate` of 24000 are Rob's, from Mistral, and the rest are Lauren's, from ElevenLabs, from before the section changed voice.
+- **Two files for each passage.** The `.ogg` is the sound (Opus, 48 kHz, one channel). The `.json` beside it has the words the voice was given and the time of each character. The recordings with a `rate` of 24000 are in Rob's voice, from Mistral, and the rest are in Lauren's, from ElevenLabs.
 
 A file's name is a fingerprint of its words, the voice, and the voice's settings. The code looks a passage up by that name, so do not rename anything.
 
